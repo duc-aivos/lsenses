@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>SoulSenses Spa - Nha Trang, Vietnam</title>
+    <meta name="description" content="SoulSenses Spa - Luxury wellness and relaxation in Nha Trang, Vietnam. Enjoy premium spa services, packages, booking, and wellness tips." />
+    <meta name="keywords" content="SoulSenses Spa, Nha Trang, Vietnam, Spa, Wellness, Massage, Booking, Spa Packages, E-commerce, Relaxation" />
+    <meta name="author" content="SoulSenses Spa" />
+
+    <!-- Font Awesome if you need it
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.10.2/css/all.css">
+  -->
+    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css"/>
+    <!--Replace with your tailwind.css once created-->
+    <link
+      href="https://unpkg.com/@tailwindcss/custom-forms/dist/custom-forms.min.css"
+      rel="stylesheet"
+    />
+    <!--Tailwind Custom Forms - use to standardise form fields - https://github.com/tailwindcss/custom-forms-->
+
+    <style>
+      @import url("https://rsms.me/inter/inter.css");
+      html {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+          "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+          "Noto Color Emoji";
+      }
+
+      .gradient {
+        background-image: linear-gradient(-225deg, #cbbacc 0%, #2580b3 100%);
+      }
+
+      button,
+      .gradient2 {
+        background-color: #f39f86;
+        background-image: linear-gradient(315deg, #f39f86 0%, #f9d976 74%);
+      }
+
+      /* Browser mockup code
+         * Contribute: https://gist.github.com/jarthod/8719db9fef8deb937f4f
+         * Live example: https://updown.io
+      */
+
+      .browser-mockup {
+        border-top: 2em solid rgba(230, 230, 230, 0.7);
+        position: relative;
+        height: 60vh;
+      }
+
+      .browser-mockup > * {
+        display: block;
+      }
+
+      /* Custom CSS for image sizing based on location */
+      .hero-img {
+        max-width: 100%;
+        max-height: 60vh;
+        object-fit: cover;
+      }
+      .about-img {
+        max-width: 100%;
+        max-height: 40vh;
+        object-fit: cover;
+      }
+      .service-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .package-img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+      }
+      .blog-img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+      }
+      .product-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+    </style>
+
+    <!-- N8n chat
+      <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+      <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+          webhookUrl: process.env.WEBHOOK_URL,
+          initialMessages: []
+        });
+      </script>  
+    -->
+    
+  </head>
+
+  <body class="gradient leading-relaxed tracking-wide flex flex-col">
+    <!--Nav-->
+    <nav id="header" class="w-full z-30 top-0 text-white py-1 lg:py-6">
+      <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-2 lg:py-6">
+        <div class="pl-4 flex items-center">
+          <a class="text-white no-underline hover:no-underline font-bold text-2xl lg:text-4xl" href="#">
+            <svg class="h-6 w-6 inline-block fill-current text-yellow-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+              <path d="M13 8V0L8.11 5.87 3 12h4v8L17 8h-4z" />
+            </svg>
+            SoulSenses Spa
+          </a>
+        </div>
+
+        <div class="block lg:hidden pr-4">
+          <button id="nav-toggle" class="flex items-center px-3 py-2 border rounded text-gray-500 border-gray-600 hover:text-gray-800 hover:border-green-500 appearance-none focus:outline-none">
+            <svg class="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <title>Menu</title>
+              <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden lg:block mt-2 lg:mt-0 text-black p-4 lg:p-0 z-20" id="nav-content">
+          <ul class="list-reset lg:flex justify-end flex-1 items-center">
+            <li class="mr-3">
+              <a class="inline-block py-2 px-4 text-black font-bold no-underline" href="#home">Home</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#about">About Us</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#services">Services</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#packages">Spa Packages</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#booking">Booking</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#blog">Blog</a>
+            </li>
+            <li class="mr-3">
+              <a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <button id="navAction" class="mx-auto lg:mx-0 hover:underline text-gray-800 font-extrabold rounded mt-4 lg:mt-0 py-4 px-8 shadow opacity-75">
+            Shop Products
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home (Hero Section) -->
+    <section id="home" class="container mx-auto h-screen pt-12">
+      <div class="text-center px-3 lg:px-0">
+        <h1 class="my-4 text-2xl md:text-3xl lg:text-5xl font-black leading-tight text-gray-800">
+          Welcome to SoulSenses Spa
+        </h1>
+        <p class="leading-normal text-gray-700 text-base md:text-xl lg:text-2xl mb-8">
+          Discover Luxury, Relaxation, and Harmony in the heart of Nha Trang, Vietnam.
+        </p>
+        <button class="mx-auto lg:mx-0 hover:underline text-gray-800 font-extrabold rounded my-2 md:my-6 py-4 px-8 shadow-lg w-48">
+          Book Now
+        </button>
+        <a href="#packages" class="inline-block mx-auto lg:mx-0 hover:underline bg-transparent text-gray-600 font-extrabold my-2 md:my-6 py-2 lg:py-4 px-8">
+          View Spa Packages
+        </a>
+      </div>
+      <div class="flex items-center w-full mx-auto content-end">
+        <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxfHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Woman getting a hot stone massage at spa salon" class="browser-mockup hero-img rounded shadow-xl" />
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="bg-gray-100 border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          About SoulSenses Spa
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="flex flex-wrap items-center">
+          <div class="w-full md:w-1/2 p-6">
+            <p class="text-gray-700 text-lg mb-6">
+              Located in the beautiful coastal city of Nha Trang, Vietnam, SoulSenses Spa offers an oasis of calm amidst the bustle of everyday life. Our luxurious treatments, traditional therapies, and modern amenities combine to deliver an unforgettable wellness experience.
+            </p>
+            <p class="text-gray-700 text-lg">
+              We believe in nurturing the mind, body, and spirit – ensuring personalized services that cater to your every need.
+            </p>
+          </div>
+          <div class="w-full md:w-1/2 p-6">
+            <img src="https://images.unsplash.com/photo-1620733723572-11c53f73a416?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwyfHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Beautiful image with spa and relaxing concept with scented oil fragrance diffuser and candles and towels" class="about-img rounded shadow-lg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-white border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          Our Services
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Service 1 -->
+          <div class="p-6">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwzfHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Healing hands" class="service-img rounded shadow" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Massage Therapy</h3>
+            <p class="text-gray-600 mt-2">
+              Experience therapeutic massages that relieve stress and rejuvenate your body. Our experts use traditional techniques combined with modern methods.
+            </p>
+          </div>
+          <!-- Service 2 -->
+          <div class="p-6">
+            <img src="https://images.unsplash.com/photo-1583417267826-aebc4d1542e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw0fHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Woman lying with prone position" class="service-img rounded shadow" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Relaxation Rituals</h3>
+            <p class="text-gray-600 mt-2">
+              Indulge in a range of relaxation rituals designed to promote calm, restore energy, and balance body and soul.
+            </p>
+          </div>
+          <!-- Service 3 -->
+          <div class="p-6">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw2fHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Beautiful Woman Getting Stones Massage in Spa Salon" class="service-img rounded shadow" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Stone Therapy</h3>
+            <p class="text-gray-600 mt-2">
+              Surrender to the warmth of therapeutic stones to relieve tension and enhance circulation in a soothing environment.
+            </p>
+          </div>
+          <!-- Service 4 -->
+          <div class="p-6">
+            <img src="https://images.unsplash.com/photo-1544843776-7c98a52e08a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw4fHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Woman in hot tub" class="service-img rounded shadow" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Hydrotherapy</h3>
+            <p class="text-gray-600 mt-2">
+              Immerse yourself in our hydrotherapy treatments that utilize the healing properties of water to revitalize your senses.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spa Packages & E-Commerce Products -->
+    <section id="packages" class="bg-gray-100 border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          Spa Packages & Products
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Package 1 -->
+          <div class="p-6 bg-white rounded shadow">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwzfHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Beautiful Woman Getting Stones Massage in Spa Salon" class="package-img rounded" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Signature Relaxation Package</h3>
+            <p class="text-gray-600 mt-2">
+              Enjoy a luxurious combination of stone therapy, massage treatments, and aromatherapy designed for complete relaxation.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xl font-bold text-gray-800">£129.99</span>
+              <button class="hover:underline gradient2 text-gray-800 font-bold rounded py-2 px-4 shadow">
+                Purchase
+              </button>
+            </div>
+          </div>
+          <!-- Package 2 (Product) -->
+          <div class="p-6 bg-white rounded shadow">
+            <img src="https://images.unsplash.com/photo-1583417267826-aebc4d1542e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw0fHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="brown wooden egg rack on brown wooden table" class="package-img rounded" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">Spa Essentials Kit</h3>
+            <p class="text-gray-600 mt-2">
+              Bring the spa experience home with our curated kit including essential oils, scrubs, and natural beauty products.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-xl font-bold text-gray-800">£59.99</span>
+              <button class="hover:underline gradient2 text-gray-800 font-bold rounded py-2 px-4 shadow">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="bg-white border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          Book Your Session
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="max-w-lg mx-auto">
+          <form class="bg-gray-100 rounded shadow-lg p-8">
+            <div class="mb-4">
+              <label class="block text-gray-700 text-sm font-bold mb-2" for="name">Name</label>
+              <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700" id="name" type="text" placeholder="Your Name" />
+            </div>
+            <div class="mb-4">
+              <label class="block text-gray-700 text-sm font-bold mb-2" for="email">Email</label>
+              <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700" id="email" type="email" placeholder="Your Email" />
+            </div>
+            <div class="mb-4">
+              <label class="block text-gray-700 text-sm font-bold mb-2" for="phone">Phone</label>
+              <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700" id="phone" type="tel" placeholder="Your Phone Number" />
+            </div>
+            <div class="mb-4">
+              <label class="block text-gray-700 text-sm font-bold mb-2" for="date">Preferred Date</label>
+              <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700" id="date" type="date" />
+            </div>
+            <div class="flex items-center justify-between">
+              <button class="w-full hover:underline gradient2 text-gray-800 font-bold rounded py-3 px-6 shadow-lg" type="submit">
+                Confirm Booking
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="bg-gray-100 border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          Wellness Blog
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="flex flex-col md:flex-row md:space-x-8">
+          <div class="md:w-1/2 p-6 bg-white rounded shadow">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw5fHxTcGF8ZW58MHx8fHwxNzU1MjcwMjAyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Body Care - instagram inspiration" class="blog-img rounded" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">
+              5 Tips for Deep Relaxation
+            </h3>
+            <p class="text-gray-600 mt-2">
+              Explore simple yet effective wellness tips to enhance your relaxation and achieve inner harmony.
+            </p>
+            <a href="#" class="inline-block mt-4 hover:underline text-indigo-600 font-bold">Read More</a>
+          </div>
+          <div class="md:w-1/2 p-6 bg-white rounded shadow mt-8 md:mt-0">
+            <img src="https://images.unsplash.com/photo-1554424518-336ec861b705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxMHx8U3BhfGVufDB8fHx8MTc1NTI3MDIwMnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Ribs - Artistic touch" class="blog-img rounded" />
+            <h3 class="text-2xl text-gray-800 font-bold mt-4">
+              Nourish Your Body and Soul
+            </h3>
+            <p class="text-gray-600 mt-2">
+              Delve into the art of mindful eating and natural treatments that invigorate both body and spirit.
+            </p>
+            <a href="#" class="inline-block mt-4 hover:underline text-indigo-600 font-bold">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information & Testimonials -->
+    <section id="contact" class="bg-white border-b py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="w-full my-2 text-4xl font-black leading-tight text-center text-gray-800">
+          Contact & Testimonials
+        </h2>
+        <div class="w-full mb-4">
+          <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        </div>
+        <div class="flex flex-col md:flex-row md:space-x-8">
+          <!-- Contact Information -->
+          <div class="md:w-1/2 p-6">
+            <h3 class="text-2xl text-gray-800 font-bold">Get in Touch</h3>
+            <p class="text-gray-600 mt-2">
+              123 Tran Phu Street,<br />
+              Nha Trang, Vietnam<br />
+              Phone: +84 123 456 789<br />
+              Email: info@soulsensesspa.com
+            </p>
+          </div>
+          <!-- Testimonials -->
+          <div class="md:w-1/2 p-6">
+            <h3 class="text-2xl text-gray-800 font-bold">Testimonials</h3>
+            <p class="text-gray-600 italic mt-2">
+              "My experience at SoulSenses Spa was transformative! I left feeling relaxed, rejuvenated, and truly cared for." – Lan T.
+            </p>
+            <p class="text-gray-600 italic mt-4">
+              "The ambiance, friendly staff, and exceptional treatments make this spa a hidden gem in Nha Trang!" – Minh P.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="gradient w-full mx-auto text-center pt-6 pb-12">
+      <h2 class="w-full my-2 text-5xl font-black leading-tight text-center text-white">
+        Embrace Your Wellbeing Today
+      </h2>
+      <div class="w-full mb-4">
+        <div class="h-1 mx-auto bg-white w-1/6 opacity-25 my-0 py-0 rounded-t"></div>
+      </div>
+      <h3 class="my-4 text-3xl font-extrabold text-white">
+        Indulge in luxury and rediscover balance.
+      </h3>
+      <button class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded my-6 py-4 px-8 shadow-lg">
+        Shop Spa Products
+      </button>
+    </section>
+
+    <!--Footer-->
+    <footer class="bg-white ">
+      <div class="container mx-auto mt-8 px-8">
+        <div class="w-full flex flex-col md:flex-row py-6">
+          <div class="flex-1 mb-6">
+            <a class="text-orange-600 no-underline hover:no-underline font-bold text-2xl lg:text-4xl" href="#">
+              <svg class="h-6 w-6 inline-block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                <path d="M13 8V0L8.11 5.87 3 12h4v8L17 8h-4z" />
+              </svg>
+              SoulSenses Spa
+            </a>
+          </div>
+
+          <div class="flex-1">
+            <p class="uppercase font-extrabold text-gray-500 md:mb-6">Links</p>
+            <ul class="list-reset mb-6">
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#faq" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">FAQ</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#help" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Help</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#support" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Support</a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex-1">
+            <p class="uppercase font-extrabold text-gray-500 md:mb-6">Legal</p>
+            <ul class="list-reset mb-6">
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#terms" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Terms</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#privacy" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Privacy</a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex-1">
+            <p class="uppercase font-extrabold text-gray-500 md:mb-6">Social</p>
+            <ul class="list-reset mb-6">
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="https://facebook.com" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Facebook</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="https://linkedin.com" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Linkedin</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="https://twitter.com" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Twitter</a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex-1">
+            <p class="uppercase font-extrabold text-gray-500 md:mb-6">Company</p>
+            <ul class="list-reset mb-6">
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#blog" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Official Blog</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#about" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">About Us</a>
+              </li>
+              <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+                <a href="#contact" class="font-light no-underline hover:underline text-gray-800 hover:text-orange-500">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      /*Toggle dropdown list*/
+      /*https://gist.github.com/slavapas/593e8e50cf4cc16ac972afcbad4f70c8*/
+
+      var navMenuDiv = document.getElementById("nav-content");
+      var navMenu = document.getElementById("nav-toggle");
+
+      document.onclick = check;
+      function check(e) {
+        var target = (e && e.target) || (event && event.srcElement);
+
+        //Nav Menu
+        if (!checkParent(target, navMenuDiv)) {
+          // click NOT on the menu
+          if (checkParent(target, navMenu)) {
+            // click on the link
+            if (navMenuDiv.classList.contains("hidden")) {
+              navMenuDiv.classList.remove("hidden");
+            } else {
+              navMenuDiv.classList.add("hidden");
+            }
+          } else {
+            // click both outside link and outside menu, hide menu
+            navMenuDiv.classList.add("hidden");
+          }
+        }
+      }
+      function checkParent(t, elm) {
+        while (t.parentNode) {
+          if (t == elm) {
+            return true;
+          }
+          t = t.parentNode;
+        }
+        return false;
+      }
+    </script>
+  </body>
+</html>
